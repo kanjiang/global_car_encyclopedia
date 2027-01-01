@@ -1,1 +1,74 @@
-[]
+[
+  {
+    "id": "fiat-grizzly",
+    "name": "Fiat Grizzly",
+    "brand": "Fiat 菲亚特",
+    "country": "意大利",
+    "category": "SUV",
+    "year": 2026,
+    "priceRMB": null,
+    "engine": "1.2&nbsp",
+    "power": null,
+    "topSpeed": null,
+    "accel": null,
+    "drivetrain": "前驱",
+    "seats": null,
+    "accent": "linear-gradient(135deg,#16222a,#3a6073)",
+    "emoji": "🚙",
+    "summary": "",
+    "description": "",
+    "facts": [],
+    "_source": {
+      "wikiTitle": "Fiat Grizzly",
+      "zhTitle": "",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/39/Fiat_Grizzly_Auto_Zuerich_2026_IMG_8626.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+    },
+    "_todo": [
+      "priceRMB",
+      "power",
+      "topSpeed",
+      "accel",
+      "seats",
+      "summary",
+      "description",
+      "facts"
+    ],
+    "_imageBytes": 63808
+  },
+  {
+    "id": "volvo-ex60",
+    "name": "Volvo EX60",
+    "brand": "Volvo 沃尔沃",
+    "country": "瑞典",
+    "category": "电动车",
+    "year": 2026,
+    "priceRMB": null,
+    "engine": "纯电驱动",
+    "power": null,
+    "topSpeed": null,
+    "accel": null,
+    "drivetrain": "四驱",
+    "seats": null,
+    "accent": "linear-gradient(135deg,#c31432,#240b36)",
+    "emoji": "🔌",
+    "summary": "",
+    "description": "",
+    "facts": [],
+    "_source": {
+      "wikiTitle": "Volvo EX60",
+      "zhTitle": "",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/77/Volvo_EX60_Auto_Zuerich_2026_IMG_9058.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+    },
+    "_todo": [
+      "priceRMB",
+      "power",
+      "topSpeed",
+      "accel",
+      "seats",
+      "summary",
+      "description",
+      "facts"
+    ],
+    "_imageBytes": 71386
+  }
+]
